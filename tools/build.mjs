@@ -160,7 +160,7 @@ const NAV = [
 function headExtras() {
   let h = '';
   const c = site.cookie_iubenda;
-  if (c) {
+  if (c && c.activ !== false) {
     h += `<script>var _iub=_iub||[];_iub.csConfiguration=${JSON.stringify({ siteId: c.siteId, cookiePolicyId: c.cookiePolicyId, lang: c.lang, storage: { useSiteId: true } })};</script>
 <script src="https://cs.iubenda.com/autoblocking/${c.siteId}.js"></script>
 <script src="https://cdn.iubenda.com/cs/gpp/stub.js"></script>
@@ -279,7 +279,7 @@ function footer(root) {
     </div>
     <div class="footer-bottom">
       <span>© 2014–<span data-year>${TODAY.slice(0, 4)}</span> ${esc(site.nume)}</span>
-      <span><a href="${root}noutati/">Noutăți</a> · <a href="${root}despre-noi/">Despre noi</a> · <a href="${root}docs/formular-230.pdf">Formular 230</a> · <a href="https://www.iubenda.com/privacy-policy/${site.cookie_iubenda.cookiePolicyId}/cookie-policy" class="iubenda-nostyle" target="_blank" rel="noopener">Politica cookie</a> · <a href="#" class="iubenda-cs-preferences-link">Preferințe cookie</a></span>
+      <span><a href="${root}noutati/">Noutăți</a> · <a href="${root}despre-noi/">Despre noi</a> · <a href="${root}docs/formular-230.pdf">Formular 230</a> · <a href="https://www.iubenda.com/privacy-policy/${site.cookie_iubenda.cookiePolicyId}/cookie-policy" class="iubenda-nostyle" target="_blank" rel="noopener">Politica cookie</a>${site.cookie_iubenda.activ !== false ? ' · <a href="#" class="iubenda-cs-preferences-link">Preferințe cookie</a>' : ''}</span>
     </div>
   </div>
 </footer>`;
