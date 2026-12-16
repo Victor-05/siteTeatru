@@ -4,7 +4,7 @@ name: Publicare site
 
 on:
   push:
-    branches: [main]
+    branches: [master, main]
   schedule:
     - cron: "0 3 * * *"   # zilnic, 05:00 ora României (iarna)
   workflow_dispatch:
