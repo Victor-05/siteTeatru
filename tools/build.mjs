@@ -247,7 +247,7 @@ function footer(root) {
     <div class="footer-grid">
       <div class="footer-brand">
         <span class="brand-text"><small>Teatrul</small><span>Coquette</span></span>
-        <p>Un spațiu de teatru alternativ, cald și prietenos. Seara – spectacole pentru adulți; dimineața – spectacole pentru copii.</p>
+        <p>Un spațiu de teatru alternativ, cald și prietenos. Seara – spectacole de teatru; dimineața – Mini Coquette, spectacole pentru copii.</p>
         <div class="socials">
           <a href="${site.social.facebook}" target="_blank" rel="noopener" aria-label="Teatrul Coquette pe Facebook">${ICON.facebook}</a>
           <a href="${site.social.instagram}" target="_blank" rel="noopener" aria-label="Teatrul Coquette pe Instagram">${ICON.instagram}</a>
@@ -363,8 +363,8 @@ function linkHref(l, root) { return /^https?:|^mailto:/.test(l.url) ? l.url : ro
     <div class="split">
       <a class="split-card night" href="${r}spectacole/">
         <span class="time">Seara</span>
-        <h3>Spectacole pentru adulți</h3>
-        <p>Dacă vii seara, găsești spectacole pentru adulți, din cele mai diverse, căutări artistice și povești pentru oameni mari.</p>
+        <h3>Spectacole de seară</h3>
+        <p>Dacă vii seara, găsești spectacole din cele mai diverse căutări artistice și povești pentru oameni mari.</p>
         <span class="link-arrow">Stagiunea curentă</span>
       </a>
       <a class="split-card morning" href="${r}mini-coquette/">
@@ -448,7 +448,7 @@ out('program/index.html', layout({
   nav: 'program',
   shows: true,
   title: 'Program & bilete',
-  description: 'Programul Teatrului Coquette: date, ore și prețuri pentru spectacolele pentru adulți (seara) și pentru copii (Mini Coquette). Cumpărați bilete online sau rezervați la 0754 990 017.',
+  description: 'Programul Teatrului Coquette: date, ore și prețuri pentru spectacolele de seară și spectacolele pentru copii (Mini Coquette). Cumpărați bilete online sau rezervați la 0754 990 017.',
   jsonld: [crumbsLd([['Acasă', ''], ['Program & bilete', 'program/']]), ...EVENTS.map(eventLd)],
   body: (r) => `
 <section class="page-hero">
@@ -465,7 +465,7 @@ out('program/index.html', layout({
       <div class="filters" data-filter-group="cat" role="group" aria-label="Filtrează programul">
         <span class="filters-label">Arată</span>
         <button class="chip" type="button" data-value="toate" aria-pressed="true">Toate</button>
-        <button class="chip" type="button" data-value="adulti" aria-pressed="false">Seara · adulți</button>
+        <button class="chip" type="button" data-value="adulti" aria-pressed="false">Seara</button>
         <button class="chip" type="button" data-value="copii" aria-pressed="false">Mini Coquette · copii</button>
       </div>
       <div data-program="list" data-months data-thumbs>${eventList(EVENTS, SHOWS_MAP, r, { months: true, thumbs: true })}</div>
@@ -507,14 +507,14 @@ out('program/index.html', layout({
     path: 'spectacole/',
     nav: 'spectacole',
     title: 'Spectacole',
-    description: 'Repertoriul Teatrului Coquette: spectacolele din stagiunea curentă și arhiva – teatru pentru adulți seara și spectacole Mini Coquette pentru copii dimineața.',
+    description: 'Repertoriul Teatrului Coquette: spectacolele din stagiunea curentă și arhiva – spectacole de seară și spectacole Mini Coquette pentru copii, dimineața.',
     jsonld: [crumbsLd([['Acasă', ''], ['Spectacole', 'spectacole/']]), { '@context': 'https://schema.org', '@type': 'ItemList', itemListElement: spectacole.filter((s) => s.stagiune).map((s, i) => ({ '@type': 'ListItem', position: i + 1, url: `${BASE}/spectacole/${s.slug}/`, name: short(s) })) }],
     body: (r) => `
 <section class="page-hero">
   <div class="wrap">
     <nav class="crumbs" aria-label="Sunteți aici"><ol><li><a href="${r}">Acasă</a></li><li aria-current="page">Spectacole</li></ol></nav>
     <h1>Spectacole</h1>
-    <p class="lead">Dacă vii seara, găsești spectacole pentru adulți, din cele mai diverse, căutări artistice și povești pentru oameni mari. Dacă vii dimineața - spectacole pentru copii.</p>
+    <p class="lead">Dacă vii seara, găsești spectacole din cele mai diverse căutări artistice și povești pentru oameni mari. Dacă vii dimineața - spectacole pentru copii.</p>
   </div>
 </section>
 <section class="section" data-filter-scope data-filter-items=".card">
@@ -529,7 +529,7 @@ out('program/index.html', layout({
       <div class="filters" data-filter-group="cat" role="group" aria-label="Public">
         <span class="filters-label">Public</span>
         <button class="chip" type="button" data-value="toate" aria-pressed="true">Toți</button>
-        <button class="chip" type="button" data-value="adulti" aria-pressed="false">Adulți · seara</button>
+        <button class="chip" type="button" data-value="adulti" aria-pressed="false">Seara</button>
         <button class="chip" type="button" data-value="copii" aria-pressed="false">Copii · Mini Coquette</button>
       </div>
     </div>
@@ -574,7 +574,7 @@ for (const s of spectacole) {
       <div>
         <ul class="tags">
           <li class="tag ${s.stagiune ? 'solid' : ''}">${s.stagiune ? 'În stagiune' : 'Arhivă'}</li>
-          <li class="tag">${kids ? 'Mini Coquette · copii' : s.familie ? 'Pentru întreaga familie' : 'Seara · adulți'}</li>
+          <li class="tag">${kids ? 'Mini Coquette · copii' : s.familie ? 'Pentru întreaga familie' : 'Spectacol de seară'}</li>
         </ul>
         <h1>${esc(s.titlu)}</h1>
         ${s.autor ? `<p class="show-author">${esc(s.autor)}</p>` : ''}

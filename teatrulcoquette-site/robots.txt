@@ -1,6 +1,0 @@
-User-agent: *
-Allow: /
-Disallow: /tools/
-Disallow: /src/
-
-Sitemap: https://www.teatrulcoquette.ro/sitemap.xml
