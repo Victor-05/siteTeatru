@@ -1,0 +1,46 @@
+{
+  "nume": "Teatrul Coquette",
+  "url": "https://www.teatrulcoquette.ro",
+  "descriere": "Teatrul Coquette – un teatru independent din București care aduce spectacole captivante pentru adulți și copii. Descoperă repertoriul nostru variat și rezervă bilete online pentru o experiență culturală de neuitat!",
+  "adresa": {
+    "text": "Calea Calarasi nr. 94, sector 3, Bucuresti",
+    "strada": "Calea Călărași nr. 94",
+    "sector": "Sector 3",
+    "oras": "București",
+    "tara": "RO",
+    "lat": 44.433142,
+    "lon": 26.118017
+  },
+  "email": {
+    "general": "acasa@teatrulcoquette.ro",
+    "ruxandra": "ruxandra@teatrulcoquette.ro",
+    "rezervari": "rezervari@teatrulcoquette.ro"
+  },
+  "telefoane": ["0754990017", "0721191675"],
+  "program_telefon": "zilnic intre 11- 19",
+  "social": {
+    "facebook": "https://www.facebook.com/teatrulcoquette",
+    "instagram": "https://www.instagram.com/teatrulcoquette.ro/"
+  },
+  "bilete": {
+    "kompostor": "https://www.kompostor.ro/evenimente-Kompostor-51",
+    "retele": [
+      { "nume": "mySTAGE", "url": "https://www.mystage.ro/#/f=0+0+teatrul-coquette_72+0+0", "logo": "img/parteneri/mystage.jpg" },
+      { "nume": "Eventim", "url": "http://www.eventim.ro/ro/artist/teatrul-coquette-1434/profile.html?ca=5", "logo": "img/parteneri/eventim.jpg" },
+      { "nume": "iaBilet", "url": "http://www.iabilet.ro/bilete-teatrul-coquette-venue-1528/", "logo": "img/parteneri/iabilet.jpg" }
+    ]
+  },
+  "newsletter": {
+    "mailchimp_u": "79c3e5411937921860a4d96e9",
+    "mailchimp_id": "9ec28e756f",
+    "mailchimp_popup_script": "https://chimpstatic.com/mcjs-connected/js/users/79c3e5411937921860a4d96e9/16b7d58f343bc2fec83795120.js"
+  },
+  "analytics": {
+    "google_ads_id": "AW-986174626"
+  },
+  "cookie_iubenda": {
+    "siteId": 4020423,
+    "cookiePolicyId": 79551847,
+    "lang": "ro"
+  }
+}

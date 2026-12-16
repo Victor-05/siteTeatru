@@ -1,0 +1,1001 @@
+{
+  "_instructiuni": "Fiecare obiect este un spectacol. 'slug' devine adresa paginii (spectacole/<slug>/). 'categorie': 'adulti' (seara) sau 'copii' (Mini Coquette). 'stagiune': true = apare la «În stagiune», false = «Arhivă». Afișul se pune în img/spectacole/<slug>/afis.jpg, iar fotografiile în img/spectacole/<slug>/galerie/ (sunt preluate automat). 'video' = coduri YouTube. Câmpurile goale pot lipsi. După modificări rulați: node tools/build.mjs",
+  "spectacole": [
+    {
+      "slug": "frida-kahlo-viva-la-vida",
+      "titlu": "Frida: Viva la vida!",
+      "autor": "De Humberto Robles",
+      "categorie": "adulti",
+      "stagiune": true,
+      "rezumat": "Spectacol inspirat din jurnalul Fridei Kahlo.",
+      "premiera": "6, 7 decembrie 2024",
+      "durata": "70 de minute",
+      "varsta": "12+",
+      "credite": [
+        "Traducere și concept: Ruxandra Bălașu",
+        "Cu: Ruxandra Bălașu, Ion Tudorache",
+        "Muzica: Ana Patan"
+      ],
+      "descriere": [
+        "Textul e scris în maniera de a vorbi a Fridei și astfel se dezvăluie adevărata ei personalitate, adevăratul ei fel de a fi: plăcerea de a folosi cuvinte din popor, cuvinte buruienoase, glume, anecdote, faptul că uneori strecura cuvinte în engleză în mod ironic. Ceea ce poate surprinde este umorul ei, foarte personal, foarte ciudat, foarte mexican și foarte îndepărtat de ceea ce poate reieși când contemplăm picturile ei. Acestea din urmă reflectă, mai mult decât orice, tristețe, durere și suferință. Multe din textele din această lucrare sunt culese din scrisorile și scrierile Fridei Kahlo. Sunt, literalmente, impresiile ei. Am adăugat, ca un condiment, fraze și poeme pe care Frida le-a trecut în jurnalul ei, legate de titlurile lucrărilor și de întâmplările din viața ei. Cred că vocea Fridei se va auzi mai adevărată și mai sinceră în acest text. (Humberto Robles, dramaturg)",
+        "Spectacolul nostru își propune să refacă momentele esențiale din biografia artistei mexicane Frida Kahlo pornind de la picturile sale, prin perspectiva dedublării: ea însăși a fost propriul ei personaj.",
+        "Faptul că pictez, că am o pasiune: asta mi-a salvat existența, avea să declare artista în ultimii ani ai vieții sale. Dincolo de clișeul culturii pop al femeii cu mono-sprânceană și flori enorme în păr, Frida Kahlo este imaginea artistului care refuză clișeele și obligă lumea să privească reprezentarea unor subiecte tabu. Arta ei un mod de a trăi. E un mod de rebeliune artistică împotriva unor încorsetări și a unor clișee din ce în ce mai greu de explicat, dar care au supraviețuit până în zilele noastre."
+      ],
+      "sectiuni": [
+        {
+          "titlu": "De ce Frida și de ce azi?",
+          "linii": [
+            "Ne dorim ca acest spectacol să reprezinte un îndemn pentru cei care îl vor privi, mai ales pentru cei mai tineri: găsește ceea ce te împlinește și străduiește-te să înveți să faci cât mai bine acel lucru, caut-o pe Frida ta. Dacă ai gasit-o, las-o să crescă!"
+          ]
+        }
+      ],
+      "presa_titlu": "Citește despre spectacolul nostru:",
+      "presa": [
+        {
+          "url": "https://ziarulpozitiv.ro/recenzie-frida-viva-la-vida-teatrul-coquette/"
+        },
+        {
+          "url": "https://adevarul.ro/blogurile-adevarul/spectacol-manifest-frida-kahlo-la-bucuresti-2406163.html"
+        },
+        {
+          "url": "https://manu.revistatango.ro/premiera-in-romania-frida-kahlo-sub-reflectoare-la-teatrul-coquette-1793"
+        },
+        {
+          "url": "https://www.artasunetelor.ro/sfaturi-muzicale/984-viva-la-vida.html"
+        },
+        {
+          "url": "https://www.jupanu.ro/sport-si-muzica/teatrul-care-doare-frumos-frida-kahlo-viva-la-vida-37202"
+        }
+      ],
+      "video": [
+        {
+          "id": "aau23WtIewc",
+          "start": 188
+        },
+        {
+          "id": "SffcANLVKHg"
+        }
+      ],
+      "foto": "Foto: Ovidiu Teșileanu",
+      "co_finantare": "2024 - producția spectacolului Frida: Viva la vida!, regia Ruxandra Bălașu, în premieră pe țară, co-finanțat de UNITER",
+      "vechi": "frida-kahlo-viva-la-vida.html"
+    },
+    {
+      "slug": "danny-and-the-deep-blue-sea",
+      "titlu": "Danny and The Deep Blue Sea",
+      "autor": "de John Patrick Shanley",
+      "categorie": "adulti",
+      "stagiune": true,
+      "rezumat": "Pentru prima data în România, pe scena Teatrului Coquette: DANNY AND THE DEEP BLUE SEA, de John Patrick Shanley (Îndoiala, Femeile din Manhattan).",
+      "credite": [
+        "Cu: Nicoleta Moscalenco, Mihai Căpățînă",
+        "Regia, scenografia și traducerea: Constantin Andrei-Ionescu"
+      ],
+      "descriere": [
+        "Pentru prima data în România, pe scena Teatrului Coquette:",
+        "DANNY AND THE DEEP BLUE SEA, de John Patrick Shanley (Îndoiala, Femeile din Manhattan).",
+        "John Patrick Shanley este una dintre cele mai puternice voci ale teatrului american contemporan – dramaturg și scenarist care transformă vulnerabilitatea personajelor în super-putere ascunsa. Shanley a cucerit Hollywood-ul cu „Moonstruck”, scenariu pentru care a primit Oscarul și Broadway-ul cu „Doubt: A Parable (Indoiala)”, distinsă cu Premiul Pulitzer pentru Dramă și Tony Award (Best Play). Aceluiași autor îi aparține și piesa „La doi pași de Mullingar”. El scrie despre oameni aflați la limită și le dă curajul de a iubi — exact miezul pe care îl veți regăsi în DANNY AND THE DEEP BLUE SEA.",
+        "Într-o seară, într-un bar din inima cartierului Bronx, un bărbat și o femeie se cunosc total întâmplător. Fiecare dintre ei fuge de lume și caută un răgaz de liniște.",
+        "O poveste de dragoste improbabilă, o şansă fragilă, între doi oameni care nu mai cred că iubirea poate apărea și pentru ei. Dar în adâncul inimii, un adânc îndepărtat precum cel al mării albastre, fiecare încă mai speră.",
+        "Un spectacol pentru toți cei care au crezut vreodată că nu mai au nicio speranță, pentru toți cei care au incetat sa viseze,pentru toți cei care au avut curaj să meargă mai departe.",
+        "Un spectacol care te face să uiți că ești la teatru, atât de reală pare povestea."
+      ],
+      "linkuri": [
+        {
+          "text": "Evenimentul pe Facebook",
+          "url": "https://www.facebook.com/events/746588584881732/"
+        }
+      ],
+      "foto": "Credite foto: Ovidiu Teșileanu",
+      "vechi": "danny-and-the-deep-blue-sea.html"
+    },
+    {
+      "slug": "si-cerul-va-fi-alb",
+      "titlu": "Și cerul va fi alb...",
+      "autor": "După This Property is Condemned, de Tennessee Williams",
+      "categorie": "adulti",
+      "stagiune": true,
+      "rezumat": "Un spectacol rafinat, o poveste, o amintire. După This Property is Condemned, de Tennessee Williams",
+      "premiera": "octombrie 2023",
+      "credite": [
+        "Ioan Andrei Ionescu și Ruxandra Bălașu sunt protagoniștii acestui spectacol.",
+        "Regia și scenografia: Mihai Manolescu"
+      ],
+      "descriere": [
+        "Inspirat din scrierile lui Tennessee Williams (Proprietate condamnată, Menajeria de sticlă, Orfeu în infern șa), regizorul Mihai Manolescu crează povestea lui Tom și Willie.",
+        "Dacă mă lași, am să-ți umplu golul din amintire cu imaginație.",
+        "Asta e promisiunea care îl atrage pe Tom, un bărbat matur, în locul în care adolescența lui a fost marcată puternic de prima iubire. Întâlnirea cu Willie, o fată ciudată care se plimbă în echilibru instabil pe o șină de tren, rămâne, însă, imaginea cea mai vie a acelor clipe.",
+        "Tom revine acolo ca să materializeze, sub ochii spectatorilor, amintirile care îl leagă de acel loc și pentru ca ele să nu mai doară."
+      ],
+      "citate_titlu": "Opinii:",
+      "citate": [
+        {
+          "text": "Ioan Andrei Ionescu și Ruxandra Bălașu funcţionează ca un duo scenic foarte bine armonizat. Precum Tom și Willie, umplu spațiul cu tăceri sugestive, se observă unul pe celălalt, se sprijină în discurs, își așteaptă și își intuiesc reacțiile, au același ritm.",
+          "sursa": "Scene și Cuvinte"
+        },
+        {
+          "text": "Fara sa vreau, acest Tom a devenit reperul meu, acest spectacol, jucat intr-un spatiu intim (unde am avut placerea sa stau chiar in primul rand, totul desfasurandu-se la maximum 1 metru de mine, uneori, in cateva scene, chiar mai aproape), a devenit emblematic.",
+          "sursa": "LaTeatru.eu",
+          "url": "https://lateatru.eu/si-cerul-va-fi-alb-teatrul-coquette/"
+        },
+        {
+          "text": "Ruxandra Bălașu și Ioan Andrei Ionescu. Sau Willie și Tom Wingfield. Doi acrobați ținuți în echilibru pe sfoara subțire a vieții de pe scenă de răsuflarea tăiată a spectatorilor.",
+          "sursa": "Luciana Antofi",
+          "url": "https://lucianantofi.wordpress.com/2024/05/10/nu-poti-uita-niciodata-sarutul-si-cerul-va-fi-alb-la-teatrul-coquette/"
+        },
+        {
+          "text": "Willie însă, jucată uluitor de Ruxandra Bălașu, transformă totul în mit, face să sclipească-n soare murdăria și schimbă sordidul în sublim.",
+          "sursa": "Liviu Ornea, Un decupaj poetic din Tennessee Williams - Și cerul va fi alb",
+          "url": "https://agenda.liternet.ro/articol/28525/Liviu-Ornea/Un-decupaj-poetic-din-Tennessee-Williams-Si-cerul-va-fi-alb.html"
+        }
+      ],
+      "linkuri": [
+        {
+          "text": "Citiți mai mult pe LiterNet.ro aici",
+          "url": "https://agenda.liternet.ro/articol/28525/Liviu-Ornea/Un-decupaj-poetic-din-Tennessee-Williams-Si-cerul-va-fi-alb.html"
+        }
+      ],
+      "vechi": "si-cerul-va-fi-alb.html"
+    },
+    {
+      "slug": "panica",
+      "titlu": "PANICĂ - Trei bărbați pe punctul de-a ceda psihic",
+      "titlu_scurt": "Panică",
+      "autor": "de Mika Myllyaho",
+      "categorie": "adulti",
+      "stagiune": true,
+      "rezumat": "O comedie inteligentă si subtila despre bărbati si nu numai.",
+      "credite": [
+        "Cu: Mihai Căpățînă, Cristi Dionise, Johnny Bădeliță",
+        "Regia și scenografia: Dorin Boca"
+      ],
+      "descriere": [
+        "Leo, Max și Johnny par trei bărbați perfect normali, care au viețile cât de cât în ordine (mai puțin unul dintre ei, care din cauza anxietății nu a mai iești din casă de foaaaaaarte mult timp, nu spunem care).",
+        "Doar că, bărbați fiind, lasă lucrurile să clocotească până trec de punctul de ”fierbere” și atunci răbufnesc.",
+        "Într-o seara târziu, Max privește la TV show-ul de succes al fratelui său când aude bătăi insistente în ușă. Panică! Cine ar putea să fie la ora aia, când pe el nu-l vizitează decât fratele lui, care e acum în direct la TV?",
+        "Când deschide, are surpriza de a îl vedea pe Leo, prietenul din adolescență cu care nu mai vorbise de ani de zile. Leo trece printr-o criză existențială și adresa lui Max era singura pe care o ținea minte.",
+        "La această situație ”emoțională” se adaugă și prezența fratelul Johnny ”știe tot”.",
+        "O noapte de ”terapie” neconvențională, care include confesiuni, sport, bere, karaoke și până la urmă, orice merge, că doar crizele emoționale nu sunt glume!",
+        "O comedie inteligentă, cu umor subtil despre micile și marile lucruri de zi cu zi."
+      ],
+      "sectiuni": [
+        {
+          "titlu": "În stagiunea curentă",
+          "linii": [
+            "Spectacolul este realizat cu sprijinul UNITER și Pro Confort Carpet",
+            "Traducerea: Cristina Toma",
+            "Cu: Gabriel Costan, Cristian Dionise și Mihai Căpățînă",
+            "Regia și scenografia: Dorin Boca"
+          ]
+        }
+      ],
+      "video": [
+        {
+          "id": "afUWBg38N6s"
+        }
+      ],
+      "foto": "Credite foto: Dorin Boca",
+      "vechi": "panica.html"
+    },
+    {
+      "slug": "inima-de-caine",
+      "titlu": "Inimă de câine",
+      "categorie": "adulti",
+      "stagiune": true,
+      "rezumat": "Un spectacol creat într-o cheie ludică despre știință și experimente.",
+      "durata": "1 h40 min.",
+      "credite": [
+        "Șarik/ Șarikov: Gabriel Costan",
+        "Filipp Filippovici Preobrajenski: Mihai Căpățînă",
+        "Viazemskaia: Anastasia Nashko",
+        "Liza Arnoldovici Bormenthal / Dactilografa Nina: Patricia Ionescu",
+        "Regia: Alina Hiristea Aldulescu",
+        "Cadrul vizual: Șerban Savu și Ciprian Duică"
+      ],
+      "credite_titlu": "Distribuția:",
+      "descriere": [
+        "Spectacolul urmărește povestea incredibilă a câinelui vagabond Șarik, care trăiește pe străzile Moscovei, într-o lume dură, plină de sărăcie, abuz și ipocrizie. Rănit și flămând, el este salvat de renumitul chirurg profesorul Filipp Filippovici Preobrajenski, un om de știință strălucit, cunoscut pentru experimentele sale îndrăznețe asupra întineririi. Din curiozitate științifică, profesorul decide să facă pe Șarik un experiment revoluționar: transplantul de hipofiză și testicule umane.",
+        "Operația are un rezultat neașteptat și tulburător. Câinele nu întinerește, ci începe să se transforme într-o ființă umană. Astfel apare Poligraf Poligrafovici Șarikov, un om nou, dar cu un comportament brutal, vulgar și violent. În loc să devină o ființă evoluată, el moștenește cele mai urâte trăsături ale omului de la care provine organul transplantat: un infractor alcoolic.",
+        "Experimentul scapă de sub control, iar profesorul și asistenta sa, Liza, înțeleg că au forțat limitele naturii, că omul greșește când se joacă de-a Dumnezeu. Încercarea de a crea artificial un „om nou” se dovedește un eșec periculos. În final, profesorul decide să-și repare greșeala: Șarikov dispare, iar în locul lui reapare câinele Șarik.",
+        "Spectacolul este o satiră puternică despre știință, putere și pericolul manipulării și ideologizării, punând întrebări esențiale despre natura umană. Progresul fără responsabilitate poate duce la consecințe monstruoase și uneori omul poate deveni mai crud decât animalul din care provine."
+      ],
+      "sursa_text": "kompostor",
+      "autor": "după Mihail Bulgakov"
+    },
+    {
+      "slug": "1-plus-1-egal-3",
+      "titlu": "1 plus 1 = 3",
+      "autor": "după Eric Bogosian",
+      "categorie": "adulti",
+      "stagiune": true,
+      "rezumat": "O declarație de dragoste din partea unui întârziat către o viitoare stea.",
+      "credite": [
+        "Cu: Denisa Mikesz, Mihai Căpățînă și Florin Kevorkian",
+        "Regia: Florin Kevorkian"
+      ],
+      "descriere": [
+        "Nu, nu suntem matematicieni, dar nici greșeală de matematică nu este. Vă invităm la avanpremiera unui spectacol sensibil, dar si plin de umor, despre principii, dorințe ascunse, parșivenie, resemnare și mai ales speranță.",
+        "Când o tânără chelneriță visează la o carieră artistică și primul întâlnit face dulci promisiuni, ies scântei."
+      ],
+      "sursa_text": "kompostor"
+    },
+    {
+      "slug": "schimbam-perdelele",
+      "titlu": "Schimbăm perdelele",
+      "autor": "adaptare după „Prah” de György Spiró",
+      "categorie": "adulti",
+      "stagiune": true,
+      "rezumat": "Ce se întâmplă atunci când ți se îndeplinește unul dintre cele mai arzătoare visuri care treptat se dovedește a fi un coșmar?",
+      "descriere": [
+        "Un soț joacă la loto și câștigă potul cel mare. Și-au dorit mult, dar acum începe coșmarul: ce vor cumpăra? Vile, excursii, opulență pe tavă. Dureri de cap. Da, e greu să fii bogat... Vor schimba chiar perdelele, totul trebuie înnoit."
+      ],
+      "citate": [
+        {
+          "text": "Un soț joacă la loto și câștigă potul cel mare. Și-au dorit mult, dar acum începe coșmarul: ce vor cumpăra? Vile, excursii, opulență pe tavă. Dureri de cap. Da, e greu să fii bogat... Vor schimba chiar perdelele, totul trebuie înnoit. Finalul e sentențios și neașteptat. Cei doi actori dau dovadă de o naturalețe provocatoare. Sunt fenomenali, inventivi, spontani.",
+          "sursa": "Alexandru Jurcan, Revista Tribuna"
+        },
+        {
+          "text": "Ambii actori crează o tensiune constantă între banal și extraordinar, între comic și tragic. Ritmul dialogului, pauzele, tăcerile și gesturile mărunte devin elemente esențiale ale spectacolului. Evoluția personajelor este condusă descendent: de la speranță la neliniște, de la vis la spaimă. Printr-o construcție dramatică simplă, concisă, densă, spectacolul ne arată că fericirea nu se cumpără, că hazardul nu oferă sens și că omul nu poate fugi de sine, nici măcar cu un bilet câștigător în buzunar.",
+          "sursa": "Alina Maer, Scene și Cuvinte"
+        }
+      ],
+      "sectiuni": [
+        {
+          "titlu": "Premii:",
+          "linii": [
+            "Premiul pentru „Cel mai bun actor”, Mihai Smarandache, și nominalizare pentru „Cea mai bună actriță”, Florentina Năstase, la Festivalul Internațional de Teatru „Atelier”, 2024"
+          ]
+        }
+      ],
+      "sursa_text": "kompostor",
+      "credite": [
+        "Cu: Mihai Smărăndache, Florentina Năstase",
+        "Regia: Victor Olăhuț"
+      ]
+    },
+    {
+      "slug": "pestii-dorm",
+      "titlu": "Peștii dorm?",
+      "autor": "de Jens Raschke",
+      "categorie": "adulti",
+      "stagiune": true,
+      "rezumat": "„Peștii dorm?” spune povestea călătoriei Jettei, o fetiță de 10 ani care a fost nevoită să se maturizeze prematur.",
+      "credite": [
+        "Regia, scenografia, muzica, light design: Dorin Boca",
+        "Cu Claudia Dionise",
+        "Coregrafia: Iulian Gliță",
+        "Voce: Cristi Dionise",
+        "Traducerea Ciprian Marinescu"
+      ],
+      "descriere": [
+        "„Peștii dorm?” spune povestea călătoriei Jettei, o fetiță de 10 ani care a fost nevoită să se maturizeze prematur și să înțeleagă, mult prea devreme, lucruri pentru care nu există explicații simple. Este o poveste în care absența este transformată într-o prezență luminoasă. O mărturisire despre doliu spusă fără teamă, cu sufletul deschis, prin joc, imaginație și iubire, așa cum doar un copil știe să o facă.",
+        "Spectacolul este realizat cu sprijinul UNITER și în colaborare cu Asociația Mama Mofturescu"
+      ],
+      "sursa_text": "kompostor"
+    },
+    {
+      "slug": "noptile-barbare",
+      "titlu": "Nopțile barbare",
+      "autor": "după „1001 de nopţi”",
+      "categorie": "adulti",
+      "stagiune": true,
+      "rezumat": "Spectacol interzis persoanelor sub 16 ani.",
+      "premiera": "11 noiembrie 2017",
+      "varsta": "16+",
+      "credite": [
+        "Cu: Ruxandra Bălașu, Ovidiu Ușvat",
+        "Regia: Ingrid Bonța",
+        "Scenografia: Daniel Divrician",
+        "Coregrafia: Andreea Novac"
+      ],
+      "descriere": [
+        "Spectacolul este o adaptare liberă după „1001 de nopţi”, dedicată publicului adult.",
+        "Pastrăm misterul nopții și al celor 1001 de povești ale Orientului, pentru a merge cu gândul dincolo de tabu-uri, într-un spectacol care împletește cuvântul cu mișcarea pentru a crea iluzia.",
+        "Asemeni Şeherezadei care îl poartă pe crudul rege Şahriar printr-o călătorie imaginară în lumi fantastice în care extremele ființei umane se întâlnesc asemenea culorilor din simbolul Yin-Yang, ne dorim să vă purtăm prin 1001 de fantasme, 1001 de stări, 1001 de mistere pentru a ajunge la gândul ca iubirea şi ințelepciunea vindecă orice, chiar si cruzimea.",
+        "Un spectacol la care vei tresări, vei râde, vei plânge și vei rămâne cu gândul că totul durează „până într-o zi, când…”",
+        "Spectacol nerecomandat persoanelor sub 16 ani."
+      ],
+      "sectiuni": [
+        {
+          "titlu": "Participări la festivaluri:",
+          "linii": [
+            "Festivalul Național de Teatru Independent - București, 2017",
+            "Delhi International Arts Festival - Delhi, India, 2018",
+            "India International Theatre Festival (Bharat Rang Mahotsav) - Delhi, Rajkot (Gujarat) - India, 2019",
+            "Saint Muse International Theatre Festival, organizat de International Theatre Institute, Ulanbataar, Mongolia Premiul pentru cea mai buna actriță în rol principal, Ruxandra Bălașu. Nominalizare pentru cel mai bun actor - Ovidiu Ușvat"
+          ]
+        }
+      ],
+      "presa": [
+        {
+          "url": "https://lateatru.eu/noptile-barbare-dupa-1001-de-nopti-teatrul-coquette/"
+        },
+        {
+          "url": "https://www.romania-insider.com/independent-theater-festival-2017/"
+        },
+        {
+          "url": "https://lateatru.eu/din-nou-la-noptile-barbare-dupa-1001-de-nopti-teatrul-coquette/"
+        },
+        {
+          "text": "Revista Tribuna, Cluj",
+          "url": "docs/noptile-barbare-tribuna.pdf"
+        }
+      ],
+      "video": [
+        {
+          "id": "05_75f6eMhA"
+        },
+        {
+          "id": "ON5Nblo-ZWk"
+        }
+      ],
+      "vechi": "noptile-barbare-dupa-1001-de-nopti.html"
+    },
+    {
+      "slug": "ursul",
+      "titlu": "Ursul",
+      "autor": "de A. P. Cehov",
+      "categorie": "adulti",
+      "stagiune": true,
+      "rezumat": "O comedie clasică, în coordonarea scenică a Ruxandrei Bălaşu, cu participarea extraordinară a lui Marius Bodochi.",
+      "credite_titlu": "Distributia:",
+      "credite": [
+        "Grigorii Stepanovici Smirnov - Marius Bodochi",
+        "Elena Ivanovna Popova - Ruxandra Balasu",
+        "Luka - Gabriel Costan"
+      ],
+      "descriere": [
+        "Teatrul Coquette aduce în scenă o comedie clasică, în coordonarea scenică a Ruxandrei Bălaşu :",
+        "Ursul, de A. P. Cehov, cu participarea extraordinară a lui Marius Bodochi.",
+        "O tânăra văduvă îndoliată, un creditor furios şi un valet fricos – iată personajele unei comedii surprinzătoare.",
+        "Tânăra văduvă Popova, cu ochi alunecoşi şi gropiţe în obraji, îşi trăieşte doliul cu mare devotament, până într-o zi când în casa ei dă buzna un creditor furios venit să recupereze o datorie. Acesta pare sa nu se înduplece de nicio sensibilitate feminină şi decide să nu se urnească până nu are câştig de cauză.",
+        "Tânăra domniţă nu numai că nu îi dă banii, dar îl şi provoacă la duel.",
+        "Ce poate ieşi dintr-o asemenea situaţie complicată?",
+        "Cu siguranţă o comedie de bună calitate!"
+      ],
+      "linkuri": [
+        {
+          "text": "Ruxandra Balasu",
+          "url": "https://www.facebook.com/ruxandra.balasu"
+        },
+        {
+          "text": "Gabriel Costan",
+          "url": "https://www.facebook.com/gabrielcostan1"
+        }
+      ],
+      "nota": "Rezervari la 0754990017 sau rezervari@teatrulcoquette.ro",
+      "sectiuni": [
+        {
+          "titlu": "La TVR",
+          "linii": [
+            "2019 – spectacolul Teatrului Coquette, Ursul, de A. P. Cehov, regia Ruxandra Bălașu, cu Marius Bodochi, Ruxandra Bălașu, Gabriel Costan, este preluat de Teatrul Național de Televiziune și difuzat pe canalele TVR Internațional din mai 2020 până în prezent."
+          ]
+        }
+      ],
+      "video": [
+        {
+          "id": "XjFdp3mxqAk"
+        }
+      ],
+      "vechi": "ursul-de-a.p.-cehov.html"
+    },
+    {
+      "slug": "regina-mama",
+      "titlu": "Regina Mamă",
+      "autor": "de Manlio Santanelli",
+      "categorie": "adulti",
+      "stagiune": false,
+      "rezumat": "O poveste captivantă despre o relație disfuncțională între mamă și fiu, plină de ironie și emoție.",
+      "premiera": "5 octombrie 2024",
+      "credite": [
+        "Cu: Olga Delia Mateescu, Gabriel Costan",
+        "Regia: Ingrid Bonța",
+        "Mulțumiri speciale: Liana Dumitru și Andrei Lepădatu"
+      ],
+      "descriere": [
+        "Teatrul Coquette aduce în scenă o nouă producție remarcabilă, având în distribuție actori de renume din teatrul românesc:",
+        "Olga Delia Mateescu, Gabriel Costan.",
+        "Regia e semnata de Ingrid Bonța.",
+        "Premiera spectacolului „Regina Mamă”, scris de renumitul dramaturg italian Manlio Santanelli, o poveste captivantă despre o relație disfuncțională între mamă și fiu, plină de ironie și emoție.",
+        "„Regina Mamă” este o piesă de teatru care explorează cu subtilitate teme universale legate de familie, conflictul între generații și dinamica puterii în relațiile interumane, oferind o experiență teatrală profundă și emoționantă, o dramă cu accente de comedie, ce aduce în prim-plan relația complexă dintre o mamă dominatoare și fiul ei. Piesa explorează teme precum legăturile de familie, dependența emoțională și manipularea.",
+        "”Am putea spune, că este o comedie, cu dragoste și ură. Dar nu e asa, pentru că ar putea fi și o dramă cu ură și dragoste, dar nici așa nu e.",
+        "Fii pregătit pentru o porție zdravănă de umor neașteptat și momente de tensiune în care te vei întreba dacă râzi din simpatie sau din nervozitate.",
+        "Oare așa au fost din totdeauna relațiile între părinți și copii?",
+        "Ei sunt ca într-un carusel având o legătură de simbioză parazitară. Au nevoie unul de celălalt să se țină în viață sau să se omoare reciproc.",
+        "Dialoguri spumoase într-o atmosferă incendiară oferă publicului o pictura sentimentală care îl transportă uneori lent, alteori brusc de la o stare la alta.",
+        "Lăsând comedia puțin deoparte, te-ai gândit vreodată cum sunt relațiile din familia ta?” Ingrid Bonța, regizoare."
+      ],
+      "presa": [
+        {
+          "url": "https://lateatru.eu/regina-mama-teatrul-coquette/"
+        }
+      ],
+      "vechi": "regina-mama.html"
+    },
+    {
+      "slug": "magnolii-si-cianura",
+      "titlu": "Magnolii si cianura",
+      "autor": "de Olga Delia Mateescu",
+      "categorie": "adulti",
+      "stagiune": false,
+      "rezumat": "Comedie politista, de Olga Delia Mateescu",
+      "credite": [
+        "Piesa castigatoare a concursului de dramaturgie politista, „Mistere. Enigme, Fiori de groaza” (2015)",
+        "Cu: Irina Ungureanu, Gabriela Niță, Alexandru Mandu și Orodel Olaru",
+        "Regia: Ingrid Bonța",
+        "Scenografia: Daniel Divrician"
+      ],
+      "descriere": [
+        "Lumea oamenilor „sus-pusi” este una intesata de intrigi si urzeli. Daca mai este in joc si o avere frumusica, miza e mai mult decat atragatoare. Un lant de victime influente si mai multe variante de crimial apar in aceasta poveste politista.",
+        "Teatrul Coquette vă propune o mică excursie în lumea misterelor. Cineva raportează găsirea unui cadavru, care dispare brusc până la venirea poliției. O fi fost o simplă farsă? O fi unul dintre cazurile care raman nerezolvate?",
+        "Un indiciu: un eveniment trecut este dezgropat. Se deschide dulapul din care mai cade câte un schelet.",
+        "O comedie polițistă, un spectacol labirint dar nu unul spatial ci unul cu ițe și ațe încurcate. Cine sunt suspecții? Cine este criminalul? Care sunt indiciile?"
+      ],
+      "vechi": "magnolii-si-cianura.html"
+    },
+    {
+      "slug": "valsul-hazardului",
+      "titlu": "Valsul Hazardului",
+      "autor": "de Victor Haim",
+      "categorie": "adulti",
+      "stagiune": false,
+      "rezumat": "O tragi-comedie despre sinceritate si coincidente",
+      "durata": "60 min.",
+      "pret_text": "Intrare: 30 ron.",
+      "credite_titlu": "Distributia:",
+      "credite": [
+        "Fata: Ruxandra Balasu",
+        "Ingerul: Mihai Capatina",
+        "Regia: Ingrid Bonta",
+        "Scenografie: Daniel Divrician"
+      ],
+      "descriere": [
+        "Un spectacol ca o spuma de sampanie. Personajele trec ca intr-un dans nebun de la seductie la furie, de la disperare la extaz, de la dragoste la ura. Totul este ca un joc ale carui atuuri sunt replicile, iar carui miza creste cu fiecare minut. Finalul aduce o rasturnare de situatie total neasteptata.",
+        "Si ca sa fiti si mai curiosi, este implicat si un inger \"negru\"."
+      ],
+      "citate": [
+        {
+          "text": "Uneori, oamenii ajung in situatii cel putin ciudate. Balanta inclina nehotarata intre rational si irational, intre iubiri adevarate si disperari de moment si lista va continua in spectaolul nostru. Ar trebui adaugat si faptul ca balanta nu inclina singura, ci este ajutata de puterea noastra de a fi sinceri. Spectacolul ”Valsul Hazardului” este o tragicomedie construita pe o structura suprarealista. Te-ai intrebat vreodata ce se intampla cand treci pragul?Ce ramane dupa tine? Chiar te-ai intrebat? Spectacolul incearca sa-i reaminteasca spectatorului de existenta continua a comicului in orice situatie tragica sa il provoace sa reflecteze si asupra dualitatii deciziilor sale. Veti intalni un personaj pe cat de simpatic pe atat de iritant, care te va intreba despre toate lucrurile pe care vrei sa le ascunzi. Vei avea curajul sa raspunzi sincer?",
+          "sursa": "Ingrid Bonta"
+        }
+      ],
+      "presa": [
+        {
+          "text": "Fa-te auzit! — O sala micuta si cocheta. Un teatru proaspat si elegant. Pe Calea Calarasi la nr. 94 o casuta boiereasca isi deschide calduros poarta pentru a te primi ...",
+          "url": "http://raluka-fa-teauzit.blogspot.ro/2014/05/valsul-hazardului.html"
+        },
+        {
+          "text": "Valsul Hazardului si Teatrul Coquette",
+          "url": "http://www.dragos-m.ro/valsul-hazardului-si-teatrul-coquette/"
+        },
+        {
+          "text": "Din nou Valsam cu Hazardul. Emil Calinescu despre Valsul Hazardului.",
+          "url": "https://emilcalinescu.eu/?s=valsul+hazardului"
+        },
+        {
+          "text": "Valsul Hazardului, in turneu!",
+          "url": "http://www.raftulcuidei.ro/valsul-hazardului-teatrul-coquette-bucuresti/"
+        },
+        {
+          "url": "http://www.postmodern.ro/articol/valsul-hazardului-sau-cum-mai-intra-francezii-rai"
+        },
+        {
+          "url": "http://recenzii-teatrale.blogspot.ro/2014/11/valsul-hazardului-la-teatrul-coquette.html"
+        }
+      ],
+      "vechi": "valsul-hazardului.html"
+    },
+    {
+      "slug": "doua-surori-si-un-pian",
+      "titlu": "Două surori şi un pian",
+      "autor": "de Nilo Cruz",
+      "categorie": "adulti",
+      "stagiune": false,
+      "rezumat": "Premiera in Romania",
+      "premiera": "15 decembrie 2018",
+      "credite_titlu": "Distributia:",
+      "credite": [
+        "Maria Celia Obispo – Celina Niţu",
+        "Locotenentul Portuondo – Pavel Bârsan",
+        "Sofia Obispo – Ruxandra Bălaşu",
+        "Victor Manuel – Alexandru Mandu",
+        "Regia: Ruxandra Bălaşu",
+        "Scenografia: Daniel Divrician",
+        "Traducerea: Ruxandra Bălaşu & Celina Niţu"
+      ],
+      "descriere": [
+        "Montarea piesei Două surori şi un pian la Teatrul Coquette reprezintă o premieră absolută în România – primul contact al publicului român cu una dintre scrierile de succes ale dramaturgului contemporan cubano- american Nilo Cruz, unul dintre numele de referinţă ale dramaturgiei contemporane.",
+        "Nilo Cruz este un autor dramatic multi-premiat (Premiul Tony, Premiul Pulitzer, Premiul Criticilor Americani de Teatru, Premiul Fundaţiei Kennedy, etc.).",
+        "*** In arsita Havanei, in anul 1991, la apusul erei sovietice, celebra scriitoare Maria Celia Obispo si sora ei, pianista Sofia Obispo, sunt plasate in arest la domiciliu pentru sfidarea regimului totalitar.",
+        "Viețile lor se întrețes in mod straniu cu cea a reprezentantului puterii, locotenentul Portuondo, când acesta caută din ce in ce mai mult apropierea scriitoarei.",
+        "Niște opere ascunse si un pian dezacordat ca mod de evadare, scrisori de dragoste codate ca singur liant cu lumea din afara si un întreg joc de-a șoarecele si pisica nasc speranțe, pasiuni si răstoarnă crezuri. Cat de mult poate influenta politica mintea si sufletul individului?",
+        "Va invitam sa va așezați in casa Obispo, ca intr-un decor de film si sa va lăsați furați de o poveste profund umana despre dragoste, libertate si demnitatea ființei!"
+      ],
+      "vechi": "doua-surori-si-un-pian.html"
+    },
+    {
+      "slug": "mostenirea",
+      "titlu": "Moștenirea",
+      "autor": "de Lucia Verona",
+      "categorie": "adulti",
+      "stagiune": false,
+      "rezumat": "Un spectacol in care Olga Delia Mateescu, una dintre actritele emblematice ale scenei romanesti, face un rol exceptional.",
+      "premiera": "18 septembrie 2016",
+      "credite": [
+        "Cu: Olga Delia Mateescu",
+        "Scenografia: Daniel Divrician",
+        "Regia: Ingrid Bonța"
+      ],
+      "descriere": [
+        "Un spectacol in care Olga Delia Mateescu, una dintre actritele emblematice ale scenei romanesti, face un rol exceptional.",
+        "„Moștenirea” a apărut ca text în volumul „Călătoarea și Shakespeare”, volum distins cu Premiul pentru Dramaturgie al Asociației Scriitorilor.",
+        "OLGA DELIA MATEESCU este „moștenitoarea” de la Teatrul Coquette.",
+        "Mireille Petit, o femeie misterioasa, dar plină de farmec își îndeplinește visul de o viață, acela de a locui în Paris și de a fi cetățean francez. Ce a sacrificat ea pentru acest vis? A devenit captivă în propriul vis, fără a mai exista cale de scăpare și e ca și o pasăre într-o colivie de aur.",
+        "În urma unei călătorii în Martinica, în care s-au intamplat lucruri misterioase, o sora se substituie celeilalte, mizând pe asemănarea fizică dintre ele. De aici încep să apară pericolele de a fi descoperită și acum trecutul secret al surorii o ia prin surprindere, punând-o în situații limita.",
+        "Ea ține un jurnal video pentru a-și alina singurătatea. Cui i se poate destăinui?",
+        "„Moștenirea” de Lucia Verona este un spectacol plin de surprize și mister, elegant, o combinație între comedie, drama și mister, un spectacol cu gust de șampanie.",
+        "În ce constă moștenirea? Cine, ce și de la cine moștenește?"
+      ],
+      "sectiuni": [
+        {
+          "titlu": "Festivaluri",
+          "linii": [
+            "2016 – participare, cu sprijinul ICR, la Festivalul Internațional de Teatru FESTIS, Chișinău, Moldova, cu spectacolul Moștenirea, de Lucia Verona. În distribuție: Olga Delia Mateescu"
+          ]
+        }
+      ],
+      "video": [
+        {
+          "id": "TWD4o4JrObo"
+        }
+      ],
+      "vechi": "mostenirea-cu-olga-delia-mateescu.html"
+    },
+    {
+      "slug": "colonelul-si-pasarile",
+      "titlu": "Colonelul și păsările",
+      "autor": "de Hristo Boicev",
+      "categorie": "adulti",
+      "stagiune": false,
+      "rezumat": "Un fel de \"M.A.S.H\" cu accente balcanice. O comedie despre relativitatea realității și a normalului.",
+      "credite_titlu": "Distribuția (în ordinea intrării în scenă):",
+      "credite": [
+        "Teresa - Celina Nițu",
+        "Meral Romska - Alexandra Gabriela Niță",
+        "Mata Hari / Nina - Ruxandra Bălașu",
+        "Doctorița - Iulia Carnaru",
+        "Colonelul Fetisov - Pavel Bârsan/ Cristian Dumitru",
+        "Regia: Ingrid Bonța",
+        "Scenografia : Daniel Divrician"
+      ],
+      "descriere": [
+        "\"Dumnezeu îi ajută întotdeauna pe cei nebuni, pentru că a fost și el nebun când a creat lumea și acum s-a îndrăgostit de propria sa greșeală.\"",
+        "Exodul nebunilor e pe cale să înceapă!",
+        "În curtea unui azil de nebuni se rătăcește un pachet cu uniforme ONU. Acest mic fapt care rupe rutina este suficient pentru ca pacienții să interpreteze totul ca pe un tainic semn militar. Ei decid să își formeze propria armată și să pornească spre Strasbourg pentru a se alătura forțelor ONU.",
+        "Un fel de \"M.A.S.H\" cu accente balcanice. O comedie despre relativitatea realității și a normalului.",
+        "Până la urmă societatea este un joc cu reguli fixe, nebunul este cel care se supune sau cel care își face propriile reguli?",
+        "Veţi găsi în acest spectacol o comedie surprinzătoare, cu mai multe niveluri de înțelegere."
+      ],
+      "sectiuni": [
+        {
+          "titlu": "Participări la festivaluri:",
+          "linii": [
+            "Festivalul Național de Teatru Independent, ediția a III a, nov. 2015 (spectacol selectat)",
+            "Festivalul Internațional de Teatru ‘Nova Drama’, Shumen, Bulgaria, mai 2016 (spectacol invitat)",
+            "Festivalul Umorului “Constantin Tănase”, Vaslui, 2016",
+            "India Great Theatre Festival, New Delhi, 2017 (spectacol selectat)"
+          ]
+        },
+        {
+          "titlu": "Premii:",
+          "premiu": true,
+          "linii": [
+            "Premiul pentru cel mai bun spectacol străin, Festivalul Internațional de Teatru ‘Nova Drama’, Shumen, Bulgaria, mai 2016",
+            "Premiul pentru cea mai bună interpretare feminină pentru Celina Nițu (rolul Teresa), Festivalul Umorului “Constantin Tănase”, Vaslui, 2016"
+          ]
+        }
+      ],
+      "presa": [
+        {
+          "text": "Exodul nebunilor (Colonelul si Pasarile) - repetitie cu public",
+          "url": "http://www.ralucauluiteanu.eu/colonelul-si-pasarile/"
+        },
+        {
+          "text": "Premiul pentru cel mai bun spectacol strain — Cel mai bun spectacol străin la Festivalul Internațional „Nova Drama”, Shumen, Bulgaria a fost desemnat „Colonelul și păsările”, realizat de Teatrul Independent Coquette, din București.",
+          "url": "http://www.evz.ro/spectacolul-colonelul-si-pasarile-al-teatrului-coquette-a-invins-in-bulgaria.html"
+        },
+        {
+          "url": "http://lateatru.eu/colonelul-si-pasarile/"
+        },
+        {
+          "url": "http://www.raftulcuidei.ro/colonelul-si-pasarile-de-hristo-boicev-cronica-de-teatru/"
+        },
+        {
+          "url": "http://www.pauldutu.eu/colonelul-si-pasarile-de-hristo-boicev/"
+        }
+      ],
+      "video": [
+        {
+          "id": "89NzGHwWYZ4",
+          "start": 8
+        }
+      ],
+      "vechi": "colonelul-si-pasarile.html"
+    },
+    {
+      "slug": "ingerul-pantofilor",
+      "titlu": "Îngerul pantofilor",
+      "autor": "dupa un text de Giovanna Zoboli",
+      "categorie": "adulti",
+      "familie": true,
+      "stagiune": false,
+      "rezumat": "Spectacol pentru intreaga familie (recomandat de la 10 +)",
+      "varsta": "10+",
+      "credite": [
+        "tradus de Florin Dumitrescu",
+        "cu: Dana Voicu",
+        "regia Stefania Maftei",
+        "scenografia Daniel Divrician",
+        "Un spectacol realizat cu sprijinul UNITER."
+      ],
+      "descriere": [
+        "Spectacol pentru intreaga familie (recomandat de la 10 +)",
+        "O poveste pentru copii și oameni mari.",
+        "O poveste despre relația copii-părinți.",
+        "O poveste despre nenumăratele feluri în care iubirea se poate manifesta.",
+        "O poveste „altfel” despre ce este cu adevărat important.",
+        "O poveste în care ochii copiilor văd nevăzutul.",
+        "O poveste."
+      ],
+      "citate": [
+        {
+          "text": "„Îngerul pantofilor” este un spectacol pentru toată familia pentru că aduce laolaltă părinţi şi copii şi le ridică oglinda în faţă şi unora şi celorlalţi. Adulţilor le aduce aminte cum să audă, iar copiilor le aduce aminte cum să vadă cu adevărat fără ecrane luminoase. Poate fi una dintre acele întâlniri cu „Î” pentru cei care nici nu ştiu câtă nevoie au de puţină atenţie şi de un strop de iubire făcută cadou.",
+          "sursa": "Yorick.ro",
+          "url": "https://yorick.ro/ingerul-pantofilor-o-poveste/"
+        }
+      ],
+      "presa": [
+        {
+          "text": "Urbology: primul spectacol de teatru din lume cu un ventriloc, miercuri la Teatrul Coquette",
+          "url": "http://urbology.ro/primul-spectacol-de-teatru-din-lume-cu-un-ventriloc-miercuri-la-teatrul-coquette/"
+        }
+      ],
+      "sigle": [
+        {
+          "src": "img/parteneri/uniter.jpg",
+          "alt": "Sigla UNITER"
+        }
+      ],
+      "vechi": "ingerul-pantofilor.html"
+    },
+    {
+      "slug": "petrecerea-de-craciun-a-lui-pettson-si-findus",
+      "titlu": "Petrecerea de Crăciun a lui Pettson și Findus",
+      "autor": "adaptare libera după cartea cu același nume a lui Sven Nordquist",
+      "categorie": "copii",
+      "stagiune": true,
+      "rezumat": "Îndrăgitele personaje Pettson și motanul lui, Findus, prind viață în noul spectacol marca Teatrul Coquette București, dedicat sărbătorilor de iarnă.",
+      "varsta": "4+",
+      "credite": [
+        "Regia si scenografia: Ruxandra Balasu",
+        "Cu: Cristi Dionise, Ruxandra Balasu, Claudia Dionise"
+      ],
+      "descriere": [
+        "În Ajunul Crăciunului, motanul vorbăreț Findus caută să îl convingă pe Pettson să meargă să aducă un brăduț și să îl împodobească.",
+        "O sanie buclucașă le strică planurile și cei doi se găsesc într-o situație nu prea bucuroasă: cineva le-a luat bradutul. Acum, Crăciunul lor pare distrus!",
+        "Dar, chiar așa să fie? Puterea prieteniei și a bunătății readuce magia Crăciunului pentru cei doi.",
+        "Un spectacol pentru întreaga familie, o adaptare libera după cartea cu același nume a lui Sven Nordquist, devenită best seller internațional."
+      ],
+      "sursa_text": "kompostor"
+    },
+    {
+      "slug": "pettson-si-findus-aventura-cu-cortul",
+      "titlu": "Pettson și Findus – Aventură cu cortul",
+      "categorie": "copii",
+      "stagiune": true,
+      "rezumat": "Un spectacol plin de umor și optimism, inspirat de îndrăgita poveste a lui Sven Nordqvist, perfect pentru copii și părinți deopotrivă!",
+      "credite": [
+        "Regia: Ruxandra Bălașu",
+        "Cu: Cristi Dionise, Ruxandra Bălașu și Claudia Dionise",
+        "Un spectacol realizat de Teatrul Coquette ©"
+      ],
+      "descriere": [
+        "Ce se întâmplă când Findus, ca un motan curios ce e, vrea cu orice preț să doarmă în cort, iar Pettson nu e deloc încântat de idee?",
+        "Debaraua oferă un milion de posibilități și ”comori” ascunse.",
+        "În aventura lor se alătură o găinușă buclucașă și nelipsita vecină curioasă.",
+        "Un plan ingenios, o mulțime de peripeții și hohote de râs sunt garantate!",
+        "Pettson și Findus ne arată că fiecare zi poate fi o aventură frumoasă și plină de bucurie, dacă o privim cu entuziasm și curiozitate! Și, invariabil, după o noapte de peripeții răsare soarele și totul e bine.",
+        "Actorii Ruxandra Bălașu, Cristi Dionise și Claudia Dionise ne aduc un spectacol plin de umor și optimism, inspirat de îndrăgita poveste a lui Sven Nordqvist, perfect pentru copii și părinți deopotrivă!"
+      ],
+      "nota": "Locuri limitate. Recomandăm rezevrarea sau achiziționarea biletelor din timp.",
+      "vechi": "new-page.html"
+    },
+    {
+      "slug": "aladdin-misterul-lampii-fermecate",
+      "titlu": "Aladdin - Misterul Lămpii Fermecate",
+      "categorie": "copii",
+      "stagiune": true,
+      "rezumat": "Adaptare după 1001 Nopți, farmec, mister, magie, haz împletite în Aladdin - Misterul Lămpii Fermecate.",
+      "credite": [
+        "Cu: Georgiana Vrațiu, Mihai Căpățînă și Altan Zecheria",
+        "Regia: Ingrid Bonța și Lucian Țigănuș"
+      ],
+      "descriere": [
+        "Când periculosul Jaffar vrea să stăpânească lumea profită de naivitatea unui băiat sărman din suburbia Bagdadului pentru a pune mâna pe lampa fermecată, a cărei duh poate îndeplini orice dorință.",
+        "Dar din fericire lucrurile nu merg așa cum le visează Jaffar, și Aladdin îi va strica planurile pe veci, ajutat de frumoasa prințesă Jasmine.",
+        "O comedie pentru copii dar și pentru cei mari."
+      ],
+      "sursa_text": "kompostor"
+    },
+    {
+      "slug": "hainele-cele-noi-ale-imparatului",
+      "titlu": "Hainele cele Noi ale Împăratului",
+      "autor": "după Hans Christian Andersen",
+      "categorie": "copii",
+      "stagiune": true,
+      "rezumat": "O comedie dupa povestea celebra a lui H. C. Andersen cu o morala de neuitat.",
+      "credite": [
+        "Distribuție: Claudia Dionise, Mihai Capatina, Gabriel Costan și Ingrid Bonța"
+      ],
+      "descriere": [
+        "Celebra poveste de Hans Christian Andersen a dat nastere unui spectacol plin de umor și invataminte. O poveste despre mandrie, linguseala, minciuna si adevar spusa cu maiestrie de Teatrul Coquette. Cand mandria este alimentata in mod constant, aceasta se dezvolta in prostie. Escrocii au in asta o mare participare. Linguseala se claseaza astfel in topul celor mai rele lucruri. Povestea cu o morala clara este construita pe placul celor mici, dar si pe al celor mari.",
+        "Imparatul isi doreste mereu sa fie cel mai adorat in toata imparatia, dar din pacate nu prea stie cum sa obtina iubirea tuturor supusilor. De aceea incepe sa creada ca prin aparitia lui in public in haine care mai de care mai frumoase, sau mai sclipitoare reuseste sa-si cucereasca poporul, care nu-si doreste alceva decat un imparat bun, drept si intelept. Oare va reusi imparatul sa se faca placut in adevaratul sens de catre popor? Cum isi va invata lectia? O poveste cu haz, cu rasturnari de situatie si cu talc, la care Teatrul Coquette va asteapta cu drag."
+      ],
+      "sursa_text": "kompostor"
+    },
+    {
+      "slug": "habarnam",
+      "titlu": "Habarnam",
+      "autor": "adaptare liberă după povestea lui Nikolai Nosov de Claudia Dionise",
+      "categorie": "copii",
+      "stagiune": true,
+      "rezumat": "O comedie pentru cei mici, dar si pentru cei mari. Cum învață Habarnam?",
+      "credite": [
+        "Cu: Alexandra Gabriela Niță, Cristian Dionise, Claudia Dionise",
+        "Scenografia : Claudia Dionise"
+      ],
+      "descriere": [
+        "Teatrul Coquette aduce spectatorilor mici și mari o nouă comedie cu tâlc despre virtuți. Călătoria inițiatică a lui Habarnam îi deschide orizonturile. Decorul viu colorat captează atenția și stârnește cu siguranță fantezia copiilor.",
+        "„Habarnam” este povestea princhidelului cu același nume, povestită de el înșuși. Este călătoria spre adevăratul lui talent. Fiind foarte trist că nimeni nu-l ia în serios și că toți ceilalți prichindei râd de el că nu știe nimic despre nimic, protagonistul încearcă diverse arte. Întâi, experimetează pictura, apoi muzica, chiar și scrisul, dar descoperă că ar fi nevoie de multă muncă ca să exceleze. Or, Habarnam, nu vrea să muncească! Vrea să fie talentat. Doar călătoria în Orașul Verde îi va deschide noi orinzonturi, el descoperindu-și într-un final cel mai mare talent al lui, care va deveni pasiune."
+      ],
+      "sursa_text": "kompostor"
+    },
+    {
+      "slug": "prostia-omeneasca",
+      "titlu": "Prostia omenească",
+      "autor": "după Ion Creangă",
+      "categorie": "copii",
+      "stagiune": true,
+      "rezumat": "Celebra poveste a lui Ion Creangă, plină de umor revine la Teatrul Coquette într-o altă distribuție,",
+      "credite": [
+        "Distribuție: Iulia Alexandra Carnaru, Florin Galan și Ingrid Bonta"
+      ],
+      "descriere": [
+        "Una dintre cele mai savuroase povești românești, într-un spectacol cu umor spumos.",
+        "Când inteligența lipsește cu desăvârșire la unii, își face loc năstrușnicia la alții.",
+        "Copiii vor învăța că inteligența este una dintre puținele trăsături sau daruri pe care le are omul din naștere, care trebuie cultivată. Vom vedea că povara prostiei este una dintre cele mai grele de dus.",
+        "După ce nevasta și soacra încep să plângă că va muri copilul în urma unui accident, și anume ca îi va cădea drobul de sare în cap, ce îi rămâne sărmanului soț de făcut? Hotărăște să plece în lume, cu făgăduința că se va întoarce, dacă va întâlni în călătoria sa cel puțin un caz, care să întreacă prostia celor două femei cu care trebuie să se confrunte. Omul nostru vede oameni care mai de care - mesteri care isi fac gardul in casa, care incearca sa suie animalul in pod si care inceraca sa adune nucile cu furca. Oare se va întoarce acasă?",
+        "O poveste cu haz și tâlc la care vă așteptăm cu drag."
+      ],
+      "sectiuni": [
+        {
+          "titlu": "În stagiunea curentă",
+          "linii": [
+            "Când nevasta și soacra lui Ion încep să plângă de faptul ca vor pierde copilul zdrobit de drobul de sare acesta se aventurează înafara satului. Promite insă la plecare că se va intoarce dacă va găsi oameni la fel sau poate mai proști decât cele două femei cu care conviețuiește. Ma multe detalii nu divulgăm, dar vă așteptăm la o comedie spumoasă pe placul tuturor.",
+            "Cu: Arina Vrabie, Andrei Iordache și Ingrid Bonța",
+            "Regia: Ingrid Bonța"
+          ]
+        }
+      ],
+      "vechi": "prostia-omeneasca.html"
+    },
+    {
+      "slug": "vulpea-si-corbul",
+      "titlu": "Vulpea si corbul",
+      "autor": "după LaFontaine",
+      "categorie": "copii",
+      "stagiune": true,
+      "rezumat": "Spectacolul este inspirat de indragita fabula cu acelasi nume, scrisa de LaFontaine, adaptata pe intelesul si pe placul copiilor.",
+      "credite": [
+        "Cu: Ruxandra Bălașu, Celina Nițu, Ingrid Bonța",
+        "Regia: Ruxandra Bălașu"
+      ],
+      "descriere": [
+        "Spectacolul este inspirat de indragita fabula cu acelasi nume, scrisa de LaFontaine, adaptata pe intelesul si pe placul copiilor. Costumele sunt deosebit de atractive, continand si masti venetiene.",
+        "Sireata Vulpe il pacaleste pe Corb, care isi doreste doar sa invete sa cante si sa danseze la concursul din padure, pentru a-i fura cascavalul. Spectacolul este intesat de momente menite sa starneasca hazul celor mici, dar si atentia lor la anumite tipuri de comportament, pe care fabula doreste sa le aduca in vedere.",
+        "Cu ajutorul prietenului Arici, dar si al micilor spectatori, Corbul va gasi un mod de o face pe Coana Vulpe sa se schimbe, sa nu mai minta si sa nu mai fure. La final, vor sarbatori reusita, dar vor trage impreuna invataturi din aceasta istorie.",
+        "Personajele sunt simpatice, devin indragite de cei mici, iar spectacolul este plin de momente savuroase.",
+        "Muzica, dansul, mastile venetiene si umorul fac deliciul spectatorilor de toate varstele!"
+      ],
+      "video": [
+        {
+          "id": "FqcheaMJ7aw"
+        }
+      ],
+      "vechi": "vulpea-si-corbul.html"
+    },
+    {
+      "slug": "praslea-cel-voinic-si-merele-de-aur",
+      "titlu": "Prâslea cel voinic și merele de aur",
+      "autor": "după Petre Ispirescu",
+      "categorie": "copii",
+      "stagiune": true,
+      "rezumat": "Spectacolul este o adaptare a celebrului basm cu același titlu al lui Petre Ispirescu.",
+      "credite": [
+        "Distribuție: Claudia Dionise, Cristian Dionise și Alexandru Făiniși"
+      ],
+      "descriere": [
+        "Spectacolul este o adaptare a celebrului basm cu același titlu al lui Petre Ispirescu.",
+        "Ne dorim sa aducem in scena una dintre cele mai frumoase povesti românești.",
+        "În grădina Împăratului Verde crește un măr prețios care face mere de aur Dar, vai! acestea furate în fiecare an când se coc de către un zmeu năstrușnic, a cărui putere stă într-un inel.",
+        "Merele de Aur, atât de prețioase împăratului sunt păzite pe rând de către cei trei fii ai săi, iar eroul, mezinul Prâslea reușește să prindă făptașul, după ce îi înfruntă și pe cei doi căpcăuni, cei doi paznici comici ai peșterii zmeului.",
+        "Însă misiunea lui Prâslea nu se încheie aici!",
+        "Zmeul a răpit-o pe frumoasa Ileana, fiica împăratului din regatul de Safir, iar Prâslea cel Voinic nu se lasă până nu o salvează pe frumoasa prințesă."
+      ],
+      "vechi": "praslea-cel-voinic-si-merele-de-aur.html"
+    },
+    {
+      "slug": "greierele-si-furnica",
+      "titlu": "Greierele și furnica",
+      "autor": "după LaFontaine și G. Topârceanu",
+      "categorie": "copii",
+      "stagiune": true,
+      "rezumat": "Spectacol dupa LaFontaine",
+      "credite": [
+        "Cu: Ruxandra Bălașu, Celina Nitu"
+      ],
+      "descriere": [
+        "Greierele si Furnica, binecunoscuta fabula, dar si după Balada unui greier mic, de G. Topârceanu, este povestita cu umor si cu istetime pentru cei mici.",
+        "Greierele, foarte pasionat de muzica lui, nesocoteste venirea iernii. Cand da de greu el va apela la strangatoarea Furnicuta Fifi, care il va trece prin niste probe de harnicie. Dar este Greierele chiar atat de lenes cum se spune, sau poate ca \"munca\" lui este muzica?",
+        "Un spectacol despre generozitate, prietenie si arta."
+      ],
+      "vechi": "greierele-si-furnica.html"
+    },
+    {
+      "slug": "califul-barza",
+      "titlu": "Califul Barză",
+      "autor": "după Wilhelm Hauff",
+      "categorie": "copii",
+      "stagiune": false,
+      "rezumat": "Spectacol pentru copii",
+      "premiera": "11 octombrie 2015",
+      "credite": [
+        "Distributia: Ovidiu Ușvat, Ruxandra Bălașu și Ingrid Bonța",
+        "Scenografia: Daniel Divrician"
+      ],
+      "descriere": [
+        "Cea mai noua productie pentru copii a Teatrului Coquette!",
+        "Spectacolul va fi jucat si in limba germana!",
+        "Spectacolul este inspirat din minunatele povești din “1001 Nopți” și este dramatizarea basmului “Califul Barză” , de Wilhelm Hauff, o frumoasă poveste construită cu mult umor adecvat atât copiilor cât și adulților, cărora le promitem de asemenea o porție bună de râs.",
+        "Pretențiosului Calif al Bagdadului i se întinde de către vicleana și răzbunătoarea vrăjitoare Kashira o cursă, din care el împreună cu marele vizir trebuie să iasă cu brio, pentru a salva orașul din ghearele lui Mizra, fiul Kashirei.",
+        "Vrajitoarea le vinde o licoare fermecata care îi poate transforma in orice fel de animal și astfel pot întelege graiul tuturor animalelor. Cum vor reuși să redevină oameni cei doi păcăliți veți vedea. Pentru a se salva trec prin diferite peripeții, dar primesc ajutorul unei preafrumoase prințese, transformată în bufniță de către aceeași vrăjitoare, ca răzbunare pentru faptul că aceasta a refuzat să se căsătorească cu Mizra."
+      ],
+      "vechi": "califul-barza.html"
+    },
+    {
+      "slug": "printesa-si-bobul-de-mazare",
+      "titlu": "Prințesa și bobul de mazăre",
+      "autor": "după H.C. Andersen",
+      "categorie": "copii",
+      "stagiune": false,
+      "rezumat": "Umor, dans, scrima si multa imaginatie in cel mai nou spectacol pentru cei mici!",
+      "premiera": "25 ianuarie 2015, la ora 11.30",
+      "descriere": [
+        "Spectacolul, pus in scena dupa frumosul basm scris de H.C. Andersen, cu un umor adecvat copiilor., este primul spectacol care a prins contur in urma experientei minunate alaturi de copii la Atelierul de Povesti.",
+        "Printul (putin mofturos, fie vorba intre noi) trebuie convins sa se casatoreasca pentru binele imparatiei. Cum isi gaseste printul perechea, daca el nici nu vrea sa auda de insuratoare? Se pare ca nici una dintre printese nu este cea potrivita, pentru ca el isi doreste o printesa adevarata. Cum se poate dovedi ca o printesa este printesa adevarata?",
+        "Se intampla insa un sir intreg de coincidente, care fac ca intr-o seara, pe furtuna, la poarta palatului sa bata o frumoasa fata. Sa fie ea oare cea aleasa? La ce probe este supusa? Vom vedea daca imparateasa va reusi sa ridice blestemul ursitoarei asupra printului.",
+        "Un spectacol care readuce in prim plan unul dintre frumoasele basme ale copilariei. Ii invitam pe copiii de toate varstele sa se bucure de el!",
+        "Umor, dans, scrima si multa imaginatie in cel mai nou spectacol pentru cei mici!"
+      ],
+      "linkuri": [
+        {
+          "text": "Atelierul de Povesti",
+          "url": "mini-coquette/atelierul-de-povesti/",
+          "intern": true
+        }
+      ],
+      "sectiuni": [
+        {
+          "titlu": "Turneu",
+          "linii": [
+            "2016 – Teatrul Coquette realizează prima sa deplasare în afara granițelor – turneul dedicat românilor din Germania, noiembrie 2016, cu spectacolele Valsul Hazardului, regia Ingrid Bonța și spectacolul pentru copii, Prințesa și bobul de mazăre, după H. C. Andersen, jucate la München, Heidelberg și Stuttgart."
+          ]
+        }
+      ],
+      "vechi": "printesa-si-bobul.html"
+    }
+  ],
+  "arhiva_afise": [
+    {
+      "id": "comedie-despre-insomnie",
+      "titlu": "Comedie despre insomnie",
+      "descriere": "după texte de Dumitru Solomon",
+      "categorie": "adulti",
+      "stagiune": true,
+      "afis": "img/arhiva/comedie-despre-insomnie.jpg",
+      "afis_mic": "img/arhiva/comedie-despre-insomnie-mic.jpg"
+    },
+    {
+      "id": "impaiati-va-iubitii",
+      "titlu": "Împăiați-vă iubiții!",
+      "categorie": "adulti",
+      "stagiune": true,
+      "afis": "img/arhiva/impaiati-va-iubitii.jpg",
+      "afis_mic": "img/arhiva/impaiati-va-iubitii-mic.jpg",
+      "descriere": "de Teodor Mazilu"
+    },
+    {
+      "id": "secretul-atomic",
+      "titlu": "Secretul atomic",
+      "descriere": "comedie de Lucia Verona",
+      "categorie": "adulti",
+      "afis": "img/arhiva/secretul-atomic.jpg",
+      "afis_mic": "img/arhiva/secretul-atomic-mic.jpg",
+      "link": "https://evz.ro/misterul-secretului-atomic.html"
+    },
+    {
+      "id": "eu-tu-si-copacul",
+      "titlu": "Eu, tu și copacul sau Șah mat",
+      "descriere": "un text de Gabriel Costan",
+      "categorie": "adulti",
+      "afis": "img/arhiva/eu-tu-si-copacul.jpg",
+      "afis_mic": "img/arhiva/eu-tu-si-copacul-mic.jpg",
+      "link": "https://www.facebook.com/EuTuSiCopaculSauSahMat/"
+    },
+    {
+      "id": "incurca-lume",
+      "titlu": "Încurcă lume",
+      "categorie": "adulti",
+      "afis": "img/arhiva/incurca-lume.jpg",
+      "afis_mic": "img/arhiva/incurca-lume-mic.jpg",
+      "link": "https://www.facebook.com/IncurcaLume/"
+    },
+    {
+      "id": "masa-zilelor-noastre",
+      "titlu": "Mașa zilelor noastre",
+      "descriere": "Un spectacol de Dana Voicu",
+      "categorie": "adulti",
+      "afis": "img/arhiva/masa-zilelor-noastre.jpg",
+      "afis_mic": "img/arhiva/masa-zilelor-noastre-mic.jpg"
+    },
+    {
+      "id": "mondenitati",
+      "titlu": "Mondenități, cap. 2",
+      "descriere": "de Ingrid Bonța",
+      "categorie": "adulti",
+      "afis": "img/arhiva/mondenitati.jpg",
+      "afis_mic": "img/arhiva/mondenitati-mic.jpg"
+    },
+    {
+      "id": "vanzatorii-ambulanti",
+      "titlu": "Vânzătorii ambulanți",
+      "categorie": "adulti",
+      "afis": "img/arhiva/vanzatorii-ambulanti.jpg",
+      "afis_mic": "img/arhiva/vanzatorii-ambulanti-mic.jpg",
+      "link": "https://www.facebook.com/pages/V%C3%A2nz%C4%83torii-Ambulan%C8%9Bi/1405206526413687"
+    },
+    {
+      "id": "muzicantii-din-bremen",
+      "titlu": "Muzicanții din Bremen",
+      "categorie": "copii",
+      "afis": "img/arhiva/muzicantii-din-bremen.jpg",
+      "afis_mic": "img/arhiva/muzicantii-din-bremen-mic.jpg",
+      "link": "https://teatrulcoquette.wordpress.com/2016/03/14/muzicantii-din-bremen-premiera-pentru-copii/"
+    },
+    {
+      "id": "oraselul-povestilor-in-pericol",
+      "titlu": "Orășelul poveștilor în pericol",
+      "categorie": "copii",
+      "afis": "img/arhiva/oraselul-povestilor-in-pericol.jpg",
+      "afis_mic": "img/arhiva/oraselul-povestilor-in-pericol-mic.jpg"
+    },
+    {
+      "id": "zauberlehrling",
+      "titlu": "Zauberlehrling",
+      "descriere": "atelier de teatru și dicție pentru copii, în limba germană",
+      "categorie": "copii",
+      "afis": "img/arhiva/zauberlehrling.jpg",
+      "afis_mic": "img/arhiva/zauberlehrling-mic.jpg"
+    }
+  ]
+}
